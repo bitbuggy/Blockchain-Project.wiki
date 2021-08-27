@@ -19,7 +19,7 @@ Functionality
 * What hashing function should be used to generate the fingerprint?
   * Perceptual, checksum, or cryptographic?
   * Different options have trade-offs between speed, reversibility, collision rate, and input-output similarity
-* In the case of a fingerprint mismatch, does the user want a location of where the differences occur? If so, how implement this functionality?
+* In the case of a fingerprint mismatch, does the user want a location of where the differences occur? If so, how to implement this functionality?
 
 Security
 * Should documents be stored indefinitely on the server? What if the database was compromised?
