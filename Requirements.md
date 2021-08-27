@@ -31,3 +31,4 @@ Security
 * Storing PDF contents on the blockchain
   * Security: Documents can contain sensitive information which should not be exposed on a public blockchain (e.g., legal documents, contracts, non-disclosure agreements, medical records)
   * Technical limitations: Document file sizes are too large to efficiently store on the blockchain
+* Handling file types other than PDF
