@@ -3,8 +3,9 @@ Welcome to the Blockchain-Project wiki!
 # 1. Define Properties
 ## People involved:
 * Client (Trust Provenance)
-   *
+   * Harvey Thomas
 * Product Owner (Tutor)
+   * Ines Castano Gomez
 * Scrum Master (Changes weekly)
 * Scrum Team (BLOCKCHAIN6)
    * Pearlyna Lim Pei Er (a1762805)
