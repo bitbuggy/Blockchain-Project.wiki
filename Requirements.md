@@ -39,10 +39,10 @@ Subject to change in rotations
 ## Current Status/Progress
 * Transformed UI mockup design into static HTML pages with basic CSS
 * Integrated Hedera Hashgraph with backend
-* Ability to flatten PDF as image, splitting the file into block and applying a hashing algorithms
+* Ability to flatten PDF as image, splitting the file into blocks and applying a hashing algorithm
 * Efficient use of Communication channels, maximising use of app extensions to improve collaborations (ie. shared files, calendar invites)
 * Consistent contribution from team, managing backlog and sprint board
-* regular reviewers for each task
+* Regular reviewers for each task
 
 # 2. Define Goals
 Our goal: 
@@ -75,13 +75,13 @@ https://www.figma.com/file/tP4O6yTorjTxj8trzy3wZn/Webpage?node-id=37%3A143
 
 # 7. Questions
 
-Functionality
+## Functionality
 * What hashing function should be used to generate the fingerprint?
   * Perceptual, checksum, or cryptographic?
   * Different options have trade-offs between speed, reversibility, collision rate, and input-output similarity
 * In the case of a fingerprint mismatch, does the user want a location of where the differences occur? If so, how to implement this functionality?
 
-Security
+## Security
 * Should documents be stored indefinitely on the server? What if the database was compromised?
 * Can document hashing take place client-side so only the fingerprints are stored on the server?
 
