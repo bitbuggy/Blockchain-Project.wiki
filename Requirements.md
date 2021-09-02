@@ -60,6 +60,13 @@ Our goal:
 ## Blockchain
 Blockchain is a distributed ledger technology that maintains copies of an entire ledger across all nodes on its network. It has provided a trustless environment to conduct transactions that are reflected in this ledger. When we say “trustless”, we mean that mechanisms exist that all nodes on the network can agree on the canonical truth of the state of the ledger. Within these ledger transactions, we can add additional data. An example of this additional data could be a digital fingerprint of an external data source. Within the context of the specified problem, this fingerprint will be of a PDF document or documents.
 
+### Key Terminology
+* TxHash: stands for transaction hash (Also known as Transaction ID - TxID). It is the reference variable we use to store our checksum. This variable is stored in the mongoDB database.
+* Private key: A key which only the owner knows. It is used sign on transactions as a way of demonstrating the owner of the wallet approving the transaction
+* Public key: A key that is showed to the public. Everyone in the network can view this key.
+* Client object: An instance of the Hedera SDK client and is used to do transactions.
+* Testnet: A simulation of the real blockchain 
+
 # 5. User Stories
 
 As a user, I want to:
